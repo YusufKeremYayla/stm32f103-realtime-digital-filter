@@ -50,3 +50,12 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+
+# STM32CubeIDE build output and local launch files
+Debug/
+Release/
+*.launch
+
+# Proteus per-user workspace files and backups
+*.workspace
+Project Backups/
